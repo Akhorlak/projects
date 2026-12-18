@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GrowthPulse – Digital Marketing Agency for Business Growth</title>
+<meta name="description" content="GrowthPulse helps businesses attract the right audience, build brand awareness and turn clicks into customers. Request a free consultation.">
+<meta property="og:title" content="GrowthPulse – Strategic Digital Marketing">
+<meta property="og:description" content="Result-driven digital marketing for real business growth.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#3047F5;--deep:#172A65;--navy:#0B1630;--purple:#7547F8;--lblue:#F3F6FF;--lgray:#F7F9FC;--text:#101B38;--muted:#657089;--green:#10B981;--bg:#fff;--card:#fff;--line:#E3E8F5;--shadow:0 8px 24px rgba(23,42,101,.08);--grad:linear-gradient(135deg,#3047F5,#5A47F7 60%,#7547F8)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#fff}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:var(--text);background:var(--bg);line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img,svg{max-width:100%}
+:focus-visible{outline:3px solid var(--purple);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+section{padding:80px 0}
+.badge{display:inline-block;background:#E6EBFF;color:var(--blue);font-size:13px;font-weight:600;padding:5px 14px;border-radius:99px;margin-bottom:16px}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em}
+h2{font-size:clamp(28px,3.4vw,38px);font-weight:800}
+.lead{color:var(--muted);margin-top:12px;max-width:520px}
+.hl{color:var(--blue)}
+.btn{display:inline-flex;align-items:center;gap:10px;font:600 15px inherit;font-family:inherit;padding:14px 26px;border-radius:50px;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:none}
+.btn-p{background:var(--grad);color:#fff;box-shadow:0 8px 20px rgba(48,71,245,.3)}
+.btn-s{background:#fff;border-color:#C9D1E8;color:var(--text)}
+.btn-w{background:#fff;color:var(--blue)}
+.btn svg{width:16px;height:16px}
+.ic{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+/* nav */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo b{display:block;font-size:19px;font-weight:800;line-height:1.1}
+.logo small{display:block;font-size:11px;color:var(--muted)}
+.links{display:flex;gap:32px;list-style:none;padding:0}
+.links a{font-size:14px;font-weight:600;padding:6px 0;border-bottom:2px solid transparent;transition:color .2s}
+.links a:hover,.links a.on{color:var(--blue);border-color:var(--blue)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:8px;cursor:pointer;color:var(--text)}
+.nav .btn{padding:11px 22px;font-size:14px}
+/* hero */
+.hero{padding:56px 0 80px;background:radial-gradient(circle at 90% 20%,#EEF1FF,transparent 55%)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(34px,4.1vw,52px);font-weight:800}
+.hero p{color:var(--muted);margin:20px 0 28px;max-width:470px;font-size:17px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.trust{display:flex;gap:24px;flex-wrap:wrap;margin-top:32px;font-size:14px;font-weight:500;list-style:none;padding:0}
+.trust li{display:flex;align-items:center;gap:8px}
+.trust span{background:var(--green);color:#fff;border-radius:50%;width:20px;height:20px;display:grid;place-items:center}
+.trust svg{width:12px;height:12px;stroke-width:3}
+.visual{position:relative;max-width:520px;margin-left:auto;width:100%;padding:20px 0}
+.blob{position:absolute;inset:0 10% 0 8%;background:linear-gradient(160deg,#C9D2FF,#D8CCFF);border-radius:48% 52% 50% 50%/55% 45% 55% 45%}
+.photo{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/4.3;margin:0 6% 0 12%;box-shadow:var(--shadow);background:linear-gradient(180deg,#EAF0FF,#F6F1FF)}
+.photo svg{width:100%;height:100%;display:block}
+.stat{position:absolute;background:#fff;border-radius:16px;padding:12px 16px;box-shadow:0 12px 30px rgba(23,42,101,.14);display:flex;align-items:center;gap:12px}
+.stat small{display:block;font-size:12px;color:var(--muted)}
+.stat b{font-size:20px;font-weight:800}
+.stat .i{width:42px;height:42px;border-radius:50%;background:#E6EBFF;color:var(--blue);display:grid;place-items:center}
+.s1{left:-2%;top:8%;flex-direction:column;align-items:flex-start;gap:2px}
+.s2{right:0;top:7%}.s3{right:-3%;top:50%}
+/* services */
+.services{background:var(--lblue)}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:40px}
+.more{color:var(--blue);font-weight:600;font-size:14px}.more:hover{text-decoration:underline}
+.grid6{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 18px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.ib{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;margin-bottom:16px;background:#E6EBFF;color:var(--blue)}
+.card h3{font-size:15px;font-weight:700;margin-bottom:6px}
+.card p{font-size:13.5px;color:var(--muted)}
+/* about */
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.desk{position:relative;border-radius:20px;overflow:visible}
+.desk .img{border-radius:20px;overflow:hidden;aspect-ratio:4/3;background:#EFE6DA}
+.desk svg{width:100%;height:100%;display:block}
+.tb{position:absolute;left:5%;bottom:-18px;background:#fff;border-radius:50px;padding:10px 20px 10px 12px;display:flex;align-items:center;gap:12px;box-shadow:0 10px 28px rgba(23,42,101,.15);font-size:13px;font-weight:600}
+.av{display:flex}.av i{width:30px;height:30px;border-radius:50%;border:2px solid #fff;margin-left:-8px;font-style:normal;color:#fff;font-size:11px;font-weight:700;display:grid;place-items:center}
+.av i:first-child{margin:0}
+.ben{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:28px}
+.ben div{display:flex;gap:12px}.ben .ib{width:42px;height:42px;margin:0;flex:none;background:var(--grad);color:#fff}
+.ben h3{font-size:15px}.ben p{font-size:13.5px;color:var(--muted)}
+/* process */
+.process{background:var(--lblue)}
+.process .wrap{display:grid;grid-template-columns:.9fr 1.5fr;gap:48px;align-items:center}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;list-style:none;padding:0;position:relative}
+.steps:before{content:"";position:absolute;top:36px;left:12%;right:12%;border-top:2px dashed #B9C4F5}
+.steps li{text-align:center;position:relative}
+.circ{width:72px;height:72px;margin:0 auto 14px;border-radius:50%;background:#fff;border:1px solid var(--line);color:var(--blue);display:grid;place-items:center;position:relative;box-shadow:var(--shadow)}
+.num{position:absolute;top:-6px;left:-6px;background:var(--blue);color:#fff;font-size:11px;font-weight:700;width:26px;height:26px;border-radius:50%;display:grid;place-items:center}
+.steps h3{font-size:15px}.steps p{font-size:13px;color:var(--muted);margin-top:4px}
+/* testimonials */
+.tm-h{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:32px}
+.arrows{display:flex;gap:10px}
+.arrows button{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;display:grid;place-items:center;color:var(--text)}
+.arrows button:hover{background:var(--blue);color:#fff}
+.track{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 40px)/3);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px}
+.track::-webkit-scrollbar{display:none}
+.t{scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 4px 14px rgba(23,42,101,.05);display:flex;flex-direction:column;gap:16px}
+.t blockquote{font-size:15px;color:#3A4560}
+.who{display:flex;align-items:center;gap:12px;margin-top:auto}
+.who .p{width:46px;height:46px;border-radius:50%;color:#fff;font-weight:700;display:grid;place-items:center;flex:none}
+.who b{display:block;font-size:14px}.who small{color:var(--muted);font-size:12.5px}
+.stars{color:#F5A623;letter-spacing:2px;font-size:15px}
+.note{font-size:12px;color:var(--muted);margin-top:16px}
+/* contact */
+.contact{background:var(--lgray)}
+.contact .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:48px;align-items:start}
+form{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:var(--shadow);display:grid;gap:16px}
+.f{display:grid;gap:6px}.f label{font-size:13.5px;font-weight:600}
+.f input,.f select,.f textarea{font:inherit;padding:12px 14px;border:1px solid #C9D1E8;border-radius:12px;background:#fff;color:var(--text);width:100%}
+.f input:focus,.f select:focus,.f textarea:focus{outline:2px solid var(--blue);border-color:var(--blue)}
+.err{color:#C0262D;font-size:12.5px;min-height:0}
+.f [aria-invalid=true]{border-color:#C0262D}
+#msg{padding:12px 14px;border-radius:12px;font-size:14px;display:none}
+#msg.ok{display:block;background:#EAF7F1;color:#0B6B4B}
+#msg.bad{display:block;background:#FDECEC;color:#8E1B21}
+/* banner */
+.banner{padding:0 0 80px}
+.bn{background:var(--grad);border-radius:20px;padding:44px 48px;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap;position:relative;overflow:hidden}
+.bn:after{content:"";position:absolute;right:-60px;top:-80px;width:280px;height:280px;border:2px solid rgba(255,255,255,.18);border-radius:50%}
+.bn .badge{background:rgba(255,255,255,.18);color:#fff}
+.bn h2{font-size:clamp(24px,3vw,32px)}.bn p{opacity:.9;margin-top:8px}
+.bn .btn{position:relative;z-index:1}
+/* footer */
+footer{background:var(--navy);color:#C7CFE6;padding:48px 0 28px}
+.ft{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+footer .logo b{color:#fff}footer .logo small{color:#97A3C6}
+.fl{display:flex;gap:26px;flex-wrap:wrap;list-style:none;padding:0;font-size:13.5px}
+.fl a:hover,.fb a:hover{color:#fff;text-decoration:underline}
+.soc{display:flex;gap:12px}
+.soc a{width:36px;height:36px;display:grid;place-items:center;border-radius:10px;background:rgba(255,255,255,.08);font-size:12px;font-weight:700;color:#fff}
+.soc a:hover{background:var(--blue)}
+.fb{border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px}
+.fb div{display:flex;gap:20px}
+/* responsive */
+@media(max-width:1100px){.grid6{grid-template-columns:repeat(3,1fr)}.process .wrap{grid-template-columns:1fr}.track{grid-auto-columns:calc((100% - 20px)/2)}}
+@media(max-width:900px){
+ section{padding:56px 0}
+ .links,.nav>.btn{display:none}.burger{display:block}
+ .links.open{display:flex;flex-direction:column;gap:6px;position:absolute;top:76px;left:0;right:0;background:#fff;padding:16px 24px 24px;border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
+ .links.open a{display:block;padding:10px 0}
+ .hero .wrap,.about .wrap,.contact .wrap{grid-template-columns:1fr}
+ .visual{margin:0 auto;max-width:440px}
+ .steps{grid-template-columns:1fr 1fr;gap:28px 12px}.steps:before{display:none}
+}
+@media(max-width:600px){
+ .wrap{padding:0 18px}
+ .grid6{grid-template-columns:1fr 1fr;gap:12px}
+ .card{padding:18px 14px}
+ .ben{grid-template-columns:1fr}
+ .track{grid-auto-columns:88%}
+ .btn{justify-content:center;flex:1 1 100%}
+ .trust{flex-direction:column;gap:10px}
+ .photo{margin:0 4%}
+ .sh .more{margin-left:0}
+ .s1{top:0}.s2{top:auto;bottom:22%;right:0}.s3{top:auto;bottom:4%;right:0}
+ .stat{padding:9px 12px}.stat b{font-size:17px}
+ .bn{padding:32px 24px}
+ .arrows{display:none}
+ .fb{flex-direction:column}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="logo" viewBox="0 0 40 40"><rect x="4" y="22" width="8" height="14" rx="2" fill="#3047F5"/><rect x="15" y="14" width="8" height="22" rx="2" fill="#3047F5"/><rect x="26" y="4" width="8" height="32" rx="2" fill="#7547F8"/></symbol>
+</defs></svg>
+
+<header>
+<div class="wrap nav">
+ <a href="#home" class="logo" aria-label="GrowthPulse home"><svg width="38" height="38"><use href="#logo"/></svg><span><b>GrowthPulse</b><small>Digital Marketing Solutions</small></span></a>
+ <nav aria-label="Main"><ul class="links" id="links">
+  <li><a href="#home" class="on">Home</a></li><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#process">Case Studies</a></li><li><a href="#testimonials">Blog</a></li><li><a href="#contact">Contact</a></li>
+ </ul></nav>
+ <a href="#contact" class="btn btn-p">Get Started <svg><use href="#arr"/></svg></a>
+ <button class="burger" id="burger" aria-expanded="false" aria-controls="links" aria-label="Toggle menu"><svg class="ic" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div>
+</header>
+
+<main id="home">
+<section class="hero"><div class="wrap">
+ <div>
+  <span class="badge">Grow Your Business Online</span>
+  <h1>Strategic Digital Marketing for Real <span class="hl">Business Growth</span></h1>
+  <p>We help businesses attract the right audience, increase brand awareness, and turn clicks into customers with result-driven digital marketing strategies.</p>
+  <div class="cta"><a href="#contact" class="btn btn-p">Get a Free Consultation <svg><use href="#arr"/></svg></a><a href="#services" class="btn btn-s">Our Services</a></div>
+  <ul class="trust">
+   <li><span><svg class="ic" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span>Proven Results</li>
+   <li><span><svg class="ic" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span>Expert Team</li>
+   <li><span><svg class="ic" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span>100% Client Satisfaction</li>
+  </ul>
+ </div>
+ <div class="visual">
+  <div class="blob" aria-hidden="true"></div>
+  <figure class="photo" role="img" aria-label="Illustration placeholder: marketing professional working on a laptop (replace with a licensed photo)">
+   <svg viewBox="0 0 400 430" aria-hidden="true"><defs><linearGradient id="bgp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E4EBFF"/><stop offset="1" stop-color="#F1EAFF"/></linearGradient></defs><rect width="400" height="430" fill="url(#bgp)"/><rect x="30" y="50" width="70" height="150" rx="6" fill="#D5DEFF" opacity=".8"/><rect x="310" y="90" width="60" height="110" rx="6" fill="#DCD2FF" opacity=".8"/><circle cx="330" cy="60" r="26" fill="#6BA36F" opacity=".5"/>
+<path d="M80 430c0-80 55-125 120-125s120 45 120 125z" fill="#F2A900"/><path d="M165 305l35 50 35-50z" fill="#fff"/><rect x="182" y="262" width="36" height="48" rx="10" fill="#7A4A2E"/>
+<ellipse cx="200" cy="215" rx="52" ry="60" fill="#8A5636"/><path d="M142 215c-10-70 30-100 62-100s70 30 54 100c-8-35-22-52-56-52s-48 17-60 52z" fill="#1E120D"/><circle cx="148" cy="190" r="22" fill="#1E120D"/><circle cx="252" cy="190" r="22" fill="#1E120D"/><circle cx="182" cy="212" r="3.5" fill="#2A1A14"/><circle cx="218" cy="212" r="3.5" fill="#2A1A14"/><path d="M182 238q18 16 36 0" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+<path d="M60 430l35-90h210l35 90z" fill="#CBD0DD"/><rect x="95" y="338" width="210" height="8" rx="3" fill="#A9B0C2"/></svg>
+  </figure>
+  <div class="stat s1"><small>Website Traffic</small><b>+256%</b><svg width="110" height="36" viewBox="0 0 110 36"><path d="M2 32l22-10 18 6 26-18 20 8 20-14" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div class="stat s2"><span class="i"><svg class="ic" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 19c0-3.5 3-5 6-5s6 1.5 6 5M15 14c3 0 6 1 6 4"/></svg></span><div><small>More Leads</small><b>+180%</b></div></div>
+  <div class="stat s3"><span class="i" style="color:var(--purple)"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></span><div><small>Conversion Rate</small><b>+120%</b></div></div>
+ </div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+ <div class="sh"><div><h2>Our Digital Marketing Services</h2><p class="lead">We offer a full range of digital marketing services to help your business reach more people and achieve sustainable growth.</p></div><a href="#contact" class="more">View All Services &rarr;</a></div>
+ <div class="grid6">
+  <article class="card"><div class="ib"><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div><h3>SEO</h3><p>Rank higher, get found, and win more customers.</p></article>
+  <article class="card"><div class="ib" style="color:var(--purple)"><svg class="ic" viewBox="0 0 24 24"><path d="M3 11v3a1 1 0 001 1h3l7 4V6L7 10H4a1 1 0 00-1 1zM18 9a4 4 0 010 6"/></svg></div><h3>Social Media Marketing</h3><p>Build your brand and engage your audience.</p></article>
+  <article class="card"><div class="ib" style="color:#0E9F74;background:#DDF6EC"><svg class="ic" viewBox="0 0 24 24"><path d="M6 3l12 8-5 1.5L11 18z"/></svg></div><h3>Pay-Per-Click (PPC)</h3><p>Target the right people and get instant results.</p></article>
+  <article class="card"><div class="ib"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div><h3>Email Marketing</h3><p>Nurture leads and turn them into loyal customers.</p></article>
+  <article class="card"><div class="ib" style="color:var(--purple)"><svg class="ic" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></div><h3>Content Marketing</h3><p>Valuable content that builds trust and drives growth.</p></article>
+  <article class="card"><div class="ib"><svg class="ic" viewBox="0 0 24 24"><path d="M4 20V10M10 20V5M16 20v-8M22 20H2"/></svg></div><h3>Analytics &amp; Reporting</h3><p>Track performance, optimize, and grow.</p></article>
+ </div>
+</div></section>
+
+<section class="about" id="about"><div class="wrap">
+ <div class="desk">
+  <div class="img" role="img" aria-label="Illustration placeholder: desk with laptop showing an analytics dashboard, coffee mug and notebook (replace with a licensed photo)">
+   <svg viewBox="0 0 400 300" aria-hidden="true"><rect width="400" height="300" fill="#E9DCCB"/><rect y="215" width="400" height="85" fill="#C9A982"/><rect x="95" y="55" width="210" height="140" rx="8" fill="#2B3350"/><rect x="104" y="64" width="192" height="122" fill="#fff"/>
+   <rect x="122" y="150" width="14" height="26" fill="#3047F5"/><rect x="144" y="135" width="14" height="41" fill="#3047F5"/><rect x="166" y="122" width="14" height="54" fill="#7547F8"/><rect x="188" y="108" width="14" height="68" fill="#3047F5"/><rect x="210" y="92" width="14" height="84" fill="#7547F8"/><path d="M120 80h90" stroke="#C9D1E8" stroke-width="4"/>
+   <path d="M70 195h260l20 20H50z" fill="#9AA3B8"/><rect x="30" y="170" width="38" height="45" rx="6" fill="#222"/><rect x="335" y="180" width="45" height="35" fill="#fff" transform="rotate(-6 355 195)"/><circle cx="360" cy="110" r="30" fill="#6BA36F"/></svg>
+  </div>
+  <div class="tb"><span class="av"><i style="background:#3047F5">A</i><i style="background:#7547F8">B</i><i style="background:#10B981">C</i></span>Trusted by 500+ businesses</div>
+ </div>
+ <div>
+  <span class="badge">Why Choose Us</span>
+  <h2>More Than Marketing.<br>We Build Your <span class="hl">Growth</span></h2>
+  <p class="lead" style="max-width:480px">We combine creativity, data, and technology to deliver marketing solutions that work. Our team is dedicated to helping you stand out, attract the right audience, and achieve your business goals.</p>
+  <div class="ben">
+   <div><span class="ib"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg></span><span><h3>Customized Strategies</h3><p>Solutions tailored to your business.</p></span></div>
+   <div><span class="ib"><svg class="ic" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-4 3-6 6-6s6 2 6 6M17 11a3 3 0 100-6M21 19c0-3-2-5-4-5"/></svg></span><span><h3>Experienced Team</h3><p>Skilled professionals with real results.</p></span></div>
+   <div><span class="ib"><svg class="ic" viewBox="0 0 24 24"><path d="M5 3h14v18H5zM9 8h6M9 12h6M9 16h3"/></svg></span><span><h3>Transparent Reporting</h3><p>Clear insights, no guesswork.</p></span></div>
+   <div><span class="ib"><svg class="ic" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0116 0v2M4 14h3v5H4zM17 14h3v5h-3z"/></svg></span><span><h3>Ongoing Support</h3><p>We're with you every step of the way.</p></span></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="process" id="process"><div class="wrap">
+ <div>
+  <span class="badge">Simple Process</span>
+  <h2>Get Started in 4 Easy Steps</h2>
+  <p class="lead">Working with us is simple. Follow these steps and let's create something amazing together.</p>
+  <a href="#contact" class="btn btn-p" style="margin-top:24px">Get a Free Consultation <svg><use href="#arr"/></svg></a>
+ </div>
+ <ol class="steps">
+  <li><div class="circ"><span class="num">01</span><svg class="ic" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></div><h3>Consultation</h3><p>We learn about your goals and challenges.</p></li>
+  <li><div class="circ"><span class="num">02</span><svg class="ic" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 14h6v6h-6zM10 7h4a3 3 0 013 3v4"/></svg></div><h3>Strategy</h3><p>We create a tailored marketing plan.</p></li>
+  <li><div class="circ"><span class="num">03</span><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Implementation</h3><p>We put the plan into action with precision.</p></li>
+  <li><div class="circ"><span class="num">04</span><svg class="ic" viewBox="0 0 24 24"><path d="M4 20V10M10 20V5M16 20v-8M22 20H2"/></svg></div><h3>Growth</h3><p>You get measurable results and ongoing support.</p></li>
+ </ol>
+</div></section>
+
+<section id="testimonials"><div class="wrap">
+ <div class="tm-h"><div><span class="badge">What Our Clients Say</span><h2>Real People. Real Results.</h2><p class="lead">Don't just take our word for it. Here's what our clients have to say about working with us.</p></div>
+ <div class="arrows"><button id="prev" aria-label="Previous testimonial"><svg class="ic" viewBox="0 0 24 24" width="18" height="18"><path d="M15 6l-6 6 6 6"/></svg></button><button id="next" aria-label="Next testimonial"><svg class="ic" viewBox="0 0 24 24" width="18" height="18"><path d="M9 6l6 6-6 6"/></svg></button></div></div>
+ <div class="track" id="track" tabindex="0" role="region" aria-label="Client testimonials">
+  <figure class="t"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>"The team at GrowthPulse delivered outstanding results. Our website traffic increased significantly, and we've seen a real difference in our online visibility."</blockquote><figcaption class="who"><span class="p" style="background:var(--blue)">SJ</span><span><b>Sarah Johnson</b><small>CEO, BrightPath Consulting</small></span></figcaption></figure>
+  <figure class="t"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>"Professional, creative, and results-driven. They really understand digital marketing and helped us grow our brand."</blockquote><figcaption class="who"><span class="p" style="background:var(--purple)">DC</span><span><b>David Carter</b><small>Founder, Carter's Fitness</small></span></figcaption></figure>
+  <figure class="t"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>"I highly recommend GrowthPulse. Their strategies are effective, and their communication is excellent."</blockquote><figcaption class="who"><span class="p" style="background:var(--deep)">ED</span><span><b>Emily Davis</b><small>Marketing Director, NovaTech</small></span></figcaption></figure>
+ </div>
+ <p class="note">Sample testimonials shown as placeholder content, not verified customer reviews.</p>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+ <div><span class="badge">Free Consultation</span><h2>Tell us about your goals</h2><p class="lead">Share a few details and we'll outline how marketing can support your business.</p></div>
+ <form id="form" novalidate>
+  <div class="f"><label for="n">Full name</label><input id="n" required autocomplete="name"><span class="err" id="en"></span></div>
+  <div class="f"><label for="e">Email address</label><input id="e" type="email" required autocomplete="email"><span class="err" id="ee"></span></div>
+  <div class="f"><label for="c">Company name (optional)</label><input id="c" autocomplete="organization"></div>
+  <div class="f"><label for="s">Service of interest</label><select id="s" required><option value="">Select a service</option><option>SEO</option><option>Social Media Marketing</option><option>Pay-Per-Click (PPC)</option><option>Email Marketing</option><option>Content Marketing</option><option>Analytics &amp; Reporting</option></select><span class="err" id="es"></span></div>
+  <div class="f"><label for="m">Message</label><textarea id="m" rows="4" required></textarea><span class="err" id="em"></span></div>
+  <button class="btn btn-p" type="submit" style="justify-self:start">Request Consultation <svg><use href="#arr"/></svg></button>
+  <div id="msg" role="status" aria-live="polite"></div>
+ </form>
+</div></section>
+
+<div class="banner"><div class="wrap"><div class="bn">
+ <div><span class="badge">Ready to Grow?</span><h2>Let's Build Your Digital Success Together</h2><p>Get a free consultation and discover how we can help your business grow online.</p></div>
+ <a href="#contact" class="btn btn-w">Get a Free Consultation <svg><use href="#arr"/></svg></a>
+</div></div></div>
+</main>
+
+<footer><div class="wrap">
+ <div class="ft">
+  <a href="#home" class="logo"><svg width="38" height="38"><use href="#logo"/></svg><span><b>GrowthPulse</b><small>Digital Marketing Solutions</small></span></a>
+  <nav aria-label="Footer"><ul class="fl"><li><a href="#home">Home</a></li><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#process">Case Studies</a></li><li><a href="#testimonials">Blog</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+  <div class="soc"><a href="#" aria-label="Facebook (placeholder link)">f</a><a href="#" aria-label="X (placeholder link)">X</a><a href="#" aria-label="LinkedIn (placeholder link)">in</a><a href="#" aria-label="Instagram (placeholder link)">ig</a><a href="#" aria-label="YouTube (placeholder link)">▶</a></div>
+ </div>
+ <div class="fb"><span>© 2026 GrowthPulse. All rights reserved.</span><div><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div></div>
+</div></footer>
+
+<script>
+const $=s=>document.querySelector(s);
+const links=$('#links'),bg=$('#burger');
+bg.onclick=()=>{const o=links.classList.toggle('open');bg.setAttribute('aria-expanded',o)};
+links.addEventListener('click',e=>{if(e.target.tagName==='A'){links.classList.remove('open');bg.setAttribute('aria-expanded',false)}});
+const anchors=[...links.querySelectorAll('a')];
+const secs=['home','services','about','process','testimonials','contact'];
+addEventListener('scroll',()=>{let cur=0;secs.forEach((id,i)=>{const el=document.getElementById(id);if(el&&el.getBoundingClientRect().top<140)cur=i});anchors.forEach((a,i)=>a.classList.toggle('on',i===cur))},{passive:true});
+const tr=$('#track'),step=()=>tr.firstElementChild.getBoundingClientRect().width+20;
+$('#prev').onclick=()=>tr.scrollBy({left:-step(),behavior:'smooth'});
+$('#next').onclick=()=>tr.scrollBy({left:step(),behavior:'smooth'});
+tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();$('#next').click()}if(e.key==='ArrowLeft'){e.preventDefault();$('#prev').click()}});
+$('#form').addEventListener('submit',e=>{
+ e.preventDefault();const m=$('#msg');m.className='';
+ const chk=(id,er,ok,txt)=>{const el=$(id);const bad=!ok(el.value.trim());$(er).textContent=bad?txt:'';el.setAttribute('aria-invalid',bad);return !bad};
+ const r=[chk('#n','#en',v=>v,'Enter your full name.'),chk('#e','#ee',v=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v),'Enter a valid email address.'),chk('#s','#es',v=>v,'Choose a service.'),chk('#m','#em',v=>v,'Tell us a bit about your goals.')];
+ if(r.includes(false)){m.className='bad';m.textContent='Please fix the highlighted fields.';return}
+ m.className='ok';m.textContent='Form validated. This is a frontend demo: no message was sent. Connect a backend or form service to deliver submissions.';
+});
+</script>
+</body>
+</html>

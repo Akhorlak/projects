@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Waymark">
+  <rect width="64" height="64" rx="16" fill="#0F2A33"/>
+  <path d="M14 46 C 22 46, 22 30, 32 30 S 44 20, 46 18" fill="none" stroke="#7FE0D6" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="1 6.5"/>
+  <circle cx="14" cy="46" r="4.6" fill="#fff" stroke="#7FE0D6" stroke-width="2.4"/>
+  <path d="M46 9c-5 0-9 3.9-9 8.8 0 6.5 9 15.2 9 15.2s9-8.700 9-15.200C55 12.900 51 9 46 9z" fill="#FF9A2E"/>
+  <circle cx="46" cy="17.800" r="3.200" fill="#0F2A33"/>
+</svg>
