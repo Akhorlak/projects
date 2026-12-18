@@ -1,0 +1,159 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>OA F.M. — Real Voices. Great Music. All Day.</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="OA F.M. — live radio, shows, news and community. Real Voices. Great Music. All Day.">
+<meta property="og:title" content="OA F.M."><meta property="og:description" content="Real Voices. Great Music. All Day.">
+<style>
+:root{--navy:#071522;--dark:#08131F;--red:#FF263D;--soft:#F5F8FC;--mut:#718096;--bd:#E5EBF2;--tx:#0c1a2a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;font-family:Inter,Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--tx);background:#fff;padding-bottom:84px;line-height:1.55;overflow-x:hidden}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}h1,h2,h3{margin:0;line-height:1.15}
+:focus-visible{outline:3px solid #fff;box-shadow:0 0 0 5px var(--red);outline-offset:1px}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--navy);color:#fff}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navy);z-index:31}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:20px}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;align-items:center}
+nav a{font-size:14px;color:#cdd7e3;padding:6px 0;border-bottom:2px solid transparent}nav a.on,nav a:hover{color:#fff;border-color:var(--red)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;border:2px solid var(--red);padding:11px 20px;border-radius:8px;font-weight:700;font-size:14px;transition:transform .2s,background .2s;min-height:44px}
+.btn:hover{transform:translateY(-2px);background:#e01e33}.btn:active{transform:scale(.97)}
+.btn.o{background:transparent;border-color:rgba(255,255,255,.5)}.btn.o:hover{background:rgba(255,255,255,.1)}
+#bg{display:none;background:none;border:0;color:#fff;width:44px;height:44px;font-size:26px}
+@media(max-width:860px){#bg{display:block}nav{position:absolute;left:0;right:0;top:64px;background:var(--navy);overflow:hidden;height:0}nav ul{flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 20px}nav a{display:block;padding:14px 0;border:0;border-bottom:1px solid #16273a}.hl{display:none}}
+.hero{position:relative;color:#fff;background:radial-gradient(ellipse at 80% 30%,#3a1420 0,transparent 55%),radial-gradient(ellipse at 20% 100%,#0e3a5c 0,transparent 50%),var(--dark);overflow:hidden}
+.hero .w{padding-top:56px;padding-bottom:56px;position:relative;z-index:2}.hero.tall .w{padding-top:90px;padding-bottom:90px}
+.hero .mic{position:absolute;right:6%;top:0;height:100%;opacity:.5;z-index:1}
+.himg{position:absolute;inset:0;opacity:.5}.hero .glow{position:absolute;inset:0;background:radial-gradient(circle at 78% 40%,rgba(255,38,61,.28),transparent 40%)}
+.hero h1{font-size:clamp(32px,6vw,58px);max-width:640px}.hero h1 span{color:var(--red)}.hero p{color:#cbd5e1;max-width:520px;font-size:17px}
+.lab{font-size:13px;font-weight:800;letter-spacing:.06em;color:#fff;margin-bottom:14px;display:block}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+section{padding:48px 0}h2{font-size:26px;margin-bottom:22px}
+.card{background:#fff;border:1px solid var(--bd);border-radius:12px;box-shadow:0 2px 10px rgba(7,21,34,.05)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.ft{padding:22px;transition:transform .25s,box-shadow .25s}.ft:hover,.sc:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(7,21,34,.1)}
+.ft b{display:block;margin:8px 0 4px}.ft p,.mut{color:var(--mut);margin:0;font-size:14px}.ic{color:var(--red);font-size:26px}
+.art{border-radius:10px;aspect-ratio:4/3;background:var(--navy);display:flex;align-items:flex-end;padding:10px;color:#fff;font-weight:700;overflow:hidden}
+.sc{overflow:hidden;transition:transform .25s,box-shadow .25s;display:block}.sc .art{border-radius:0}.sc .in{padding:14px}.sc h3{font-size:17px}
+.tag{display:inline-block;font-size:11px;font-weight:800;padding:3px 8px;border-radius:99px;background:#fde4e7;color:#c0152a}.tag.live{background:var(--red);color:#fff}.tag.rec{background:#e6edf5;color:#41536b}
+.np{padding:18px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}.np .art{width:72px;aspect-ratio:1;flex:none}
+.wave{display:flex;align-items:center;gap:3px;height:44px;flex:1;min-width:140px}
+.wave i{flex:1;max-width:6px;min-width:2px;height:100%;background:var(--red);border-radius:3px;transform:scaleY(.15);animation:wv 1s ease-in-out infinite alternate;animation-play-state:paused;animation-delay:calc(var(--i)*-.17s);will-change:transform}
+.wave.on i{animation-play-state:running}@keyframes wv{to{transform:scaleY(1)}}
+.pp{width:48px;height:48px;border-radius:50%;background:var(--red);color:#fff;border:0;font-size:18px;flex:none}.pp:hover{background:#e01e33}
+.msg{font-size:13px;color:var(--mut)}.msg.err{color:#c0152a}
+.fil{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px;align-items:center}
+.chip{border:1px solid var(--bd);background:#fff;border-radius:99px;padding:8px 16px;font-size:13px;font-weight:600;min-height:40px}.chip[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+input,textarea,select{font:inherit;width:100%;padding:12px;border:1px solid var(--bd);border-radius:8px;background:var(--soft);color:var(--tx)}
+label{font-size:13px;font-weight:700;display:block;margin:14px 0 6px}.er{color:#c0152a;font-size:12px;min-height:16px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;background:var(--soft);border-radius:12px;padding:28px 10px}.stats b{font-size:28px;display:block}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}@media(max-width:760px){.two{grid-template-columns:1fr}}
+.news{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--bd);align-items:flex-start}.news .art{width:130px;flex:none;aspect-ratio:4/3}.news h3{font-size:17px;margin:6px 0}
+@media(max-width:520px){.news{flex-direction:column}.news .art{width:100%}}
+footer{background:var(--navy);color:#cdd7e3;padding:40px 0 20px;font-size:14px}footer .fl{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}footer a{margin-right:14px;color:#cdd7e3}footer a:hover{color:#fff}
+#mini{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--navy);color:#fff;border-top:1px solid #1b3047;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px))}
+#mini .r{max-width:1120px;margin:auto;display:flex;align-items:center;gap:12px}#mini .art{width:44px;aspect-ratio:1;flex:none;padding:0}#mini .t{flex:1;min-width:0;line-height:1.25}#mini .t b,#mini .t small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#mini small{color:#9fb0c4}#mini .wave{max-width:120px;height:26px;flex:none}@media(max-width:520px){#mini .wave{display:none}}
+.lp{min-height:calc(100vh - 150px);background:radial-gradient(circle at 50% 30%,#2a1020,transparent 55%),var(--dark);color:#fff;text-align:center;padding:40px 20px 60px}
+.disc{width:min(260px,62vw);aspect-ratio:1;border-radius:50%;border:4px solid var(--red);margin:26px auto;display:grid;place-items:center;background:radial-gradient(circle,#40202c,#0b1a2a);font-size:54px;transition:transform .4s}.disc.on{transform:scale(1.04)}
+.big{width:76px;height:76px;font-size:28px}.lp .wave{max-width:420px;margin:18px auto}
+.lb{position:fixed;inset:0;background:rgba(3,8,14,.94);z-index:60;display:grid;place-items:center;padding:20px}.lb .art{width:min(90vw,820px);aspect-ratio:16/10;font-size:20px}
+.lb button{position:absolute;background:#16273a;color:#fff;border:0;border-radius:8px;width:44px;height:44px;font-size:20px}
+.rv{opacity:0}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1}}
+</style></head><body>
+<header><div class="w bar"><a class="logo" href="#/" aria-label="OA F.M. home"><svg width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="#FF263D" stroke-width="2.4" stroke-linecap="round"><circle cx="15" cy="15" r="3" fill="#FF263D"/><path d="M9 9a8.5 8.5 0 000 12M21 9a8.5 8.5 0 010 12M4.5 5a15 15 0 000 20M25.5 5a15 15 0 010 20"/></svg>OA F.M.</a>
+<nav id="nav" aria-label="Main"><ul id="nl"></ul></nav><a class="btn hl" href="#/live">Listen Live</a><button id="bg" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button></div></header>
+<main id="m"></main>
+<footer><div class="w"><div class="fl"><div><div class="logo" style="color:#fff">OA F.M.</div><p>Real Voices. Great Music. All Day.</p><p id="soc"></p></div><div><a href="#/contact">Contact</a><a href="#/privacy">Privacy Policy</a><a href="#/terms">Terms and Conditions</a></div></div><p class="mut" style="margin-top:24px">© 2026 OA F.M. All rights reserved.</p></div></footer>
+<div id="mini" role="region" aria-label="Mini player"><div class="r"><div class="art" id="mart" style="background:linear-gradient(135deg,#FF263D,#4a1020)">♪</div><div class="t"><b id="mt">OA F.M. Live</b><small id="ms">Not connected</small></div><div class="wave" aria-hidden="true"></div><button class="pp" data-play aria-label="Play">▶</button><a class="btn o" href="#/live" style="padding:8px 12px">Full player</a></div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+<script>
+/* ===== STATION CONFIG — replace placeholders before launch ===== */
+const C={name:'OA F.M.',streamUrl:'',nowPlaying:{title:'Live Broadcast',artist:'OA F.M.'},tz:'Africa/Lagos',
+contact:{address:'NO 1, MAIN ST, IKEJA, LAGOS',phone:'+234700123-OAFM',email:'test@oafm.com',hours:'MON 8:00 AM - 9:00PM | TEU 8:00 AM - 9:00PM | WED 8:00 AM - 9:00PM | THU 8:00 AM - 9:00PM | FRI 8:00 AM - 9:00PM | SAT 8:00 AM - 9:00PM | SUN 8:00 AM - 9:00PM'},
+social:{Facebook:'',X:'',Instagram:'',YouTube:''},formEndpoint:'',
+stats:[['24/7','On Air'],['100K+','Listeners (sample)'],['Music','News & More']]};
+const SH=[{id:'morning-vibes',n:'Morning Vibes',d:'Start your day with upbeat music and good conversation.',h:'DJ Flex',days:[1,2,3,4,5],s:6,e:10,hue:25},
+{id:'the-drive-time',n:'The Drive Time',d:'Hits and headlines for the commute home.',h:'Sarah B',days:[1,2,3,4,5],s:10,e:14,hue:200},
+{id:'afternoon-groove',n:'Afternoon Groove',d:'Smooth tracks to carry you through the afternoon.',h:'Kay Style',days:[1,2,3,4,5],s:14,e:18,hue:280},
+{id:'the-night-shift',n:'The Night Shift',d:'Late-night grooves and listener requests.',h:'DJ Blaze',days:[0,1,2,3,4,5,6],s:22,e:24,hue:230},
+{id:'weekend-vibes',n:'Weekend Vibes',d:'The party starts here, with the best of the week.',h:'Tolu',days:[0,6],s:10,e:14,hue:320},
+{id:'top-10-countdown',n:'Top 10 Countdown',d:'This week’s ten biggest tracks, counted down.',h:'Joy C',days:[5],s:20,e:22,hue:350}];
+const DN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+const NW=[['Community clean-up day planned','Community','Placeholder article: replace with verified station news.',1],['New music releases to watch this week','Music','Placeholder article: a roundup of new songs.',2],['Local youth skills programme opens','Local','Placeholder article about a local initiative.',3],['Entertainment: festival season preview','Entertainment','Placeholder article for entertainment coverage.',4],['Sports: weekend fixtures preview','Sports','Placeholder article for sports coverage.',5],['Listeners’ choice returns to the airwaves','Community','Placeholder article about listener requests.',6],['Studio upgrade brings clearer sound','Local','Placeholder article about the studio.',7]].map((a,i)=>({id:'n'+i,t:a[0],c:a[1],s:a[2],date:'Sample content · 2026',hue:a[3]*50}));
+const GL=[['Studio session','Studio'],['Live event night','Events'],['Community meet-up','Community'],['On-air desk','Studio'],['Concert crowd','Events'],['Volunteer day','Community'],['Behind the scenes','Studio'],['Station anniversary','Events']].map((g,i)=>({t:g[0],c:g[1],hue:i*43}));
+const bg=(h,k)=>(k?`background:url(images/${k}.jpg) center/cover no-repeat,`:'background:')+`linear-gradient(135deg,hsl(${h} 70% 32%),#08131F)`;
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const wave=()=>`<div class="wave" aria-hidden="true">${Array.from({length:32},(_,i)=>`<i style="--i:${i%11}"></i>`).join('')}</div>`;
+$('#mini .wave').outerHTML=wave();
+/* ===== shared audio controller (one element for the whole app) ===== */
+const A=new Audio();A.preload='none';const P={playing:false,loading:false,err:''};
+function setup(){return !C.streamUrl}
+function toggle(){P.err='';if(setup()){P.err='No stream URL configured yet. This is a DEMO portfolio only.';ui();return}
+if(!A.src)A.src=C.streamUrl;if(A.paused){P.loading=true;ui();A.play().catch(e=>{P.loading=false;P.err='Playback could not start. Check the stream or try again.';ui()})}else A.pause()}
+['play','playing','pause','ended','waiting','error','volumechange'].forEach(ev=>A.addEventListener(ev,()=>{P.playing=!A.paused&&!A.error;P.loading=ev==='waiting'||(ev==='play'&&A.readyState<3);if(ev==='error')P.err='The stream is unavailable right now.';ui()}));
+function ui(){$$('[data-play]').forEach(b=>{b.textContent=P.loading?'…':P.playing?'❚❚':'▶';b.setAttribute('aria-label',P.playing?'Pause':'Play')});
+$$('.wave').forEach(w=>w.classList.toggle('on',P.playing));$$('.disc').forEach(d=>d.classList.toggle('on',P.playing));
+const st=setup()?'Stream not configured':P.err?'Unavailable':P.loading?'Connecting…':P.playing?'LIVE · On air':'Paused';
+$('#ms').textContent=st;$$('.st').forEach(e=>e.textContent=st);$$('.pe').forEach(e=>{e.textContent=P.err;e.className='pe msg'+(P.err?' err':'')});
+const m=$('#mut');if(m)m.textContent=A.muted?'🔇':'🔊'}
+document.addEventListener('click',e=>{if(e.target.closest('[data-play]'))toggle()});
+/* ===== helpers ===== */
+const onAir=s=>{const f=new Intl.DateTimeFormat('en-US',{timeZone:C.tz,weekday:'short',hour:'numeric',hour12:false}).formatToParts(new Date());const g=t=>f.find(p=>p.type===t).value;const d=DN.indexOf(g('weekday')),h=+g('hour')%24;return s.days.includes(d)&&h>=s.s&&h<s.e};
+const hr=h=>(h%12||12)+(h<12||h===24?' AM':' PM');
+const sched=s=>(s.days.length===7?'Daily':s.days.length===5?'Mon–Fri':s.days.map(d=>DN[d]).join(', '))+' · '+hr(s.s)+' – '+hr(s.e);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const hero=(h,p,big)=>`<div class="hero ${big?'':'tall'}"><div class="himg" style="background:url(images/hero-${(location.hash.split('/')[1]||'home').replace(/[^a-z]/g,'')}.jpg) center/cover no-repeat"></div><div class="glow"></div><svg class="mic" viewBox="0 0 120 400" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2"><rect x="35" y="40" width="50" height="110" rx="25"/><path d="M20 120v10a40 40 0 0080 0v-10M60 170v140M30 330h60"/></svg><div class="w"><span class="lab rv">OA F.M.</span><h1 class="rv">${h}</h1><p class="rv">${p}</p>${big?`<div class="cta"><a class="btn rv" href="#/live">▶ Listen Live</a><a class="btn o rv" href="#/live">Watch Live</a></div>`:''}</div></div>`;
+const npCard=()=>`<div class="card np"><div class="art" style="background:linear-gradient(135deg,#FF263D,#2a1020);font-size:28px">♪</div><div style="flex:1;min-width:150px"><b>${C.nowPlaying.title}</b><div class="mut">${C.nowPlaying.artist}</div><div class="msg st"></div></div>${wave()}<button class="pp" data-play aria-label="Play">▶</button><div class="pe msg" style="width:100%" role="status"></div></div>`;
+const sc=s=>`<a class="card sc rv" href="#/shows/${s.id}"><div class="art" style="${bg(s.hue,s.id)}">${s.n}</div><div class="in">${onAir(s)?'<span class="tag live">ON AIR</span> ':'<span class="tag rec">Scheduled</span> '}<h3>${s.n}</h3><p class="mut">${s.d}</p><p class="mut">${sched(s)}${s.h?' · With '+s.h:''}</p></div></a>`;
+const note=t=>`<p class="msg" style="margin-top:16px">${t}</p>`;
+/* ===== pages ===== */
+const R={
+'/':()=>hero('Real Voices.<br>Great Music. <span>All Day.</span>','Your favourite radio station bringing you the best music, updates and entertainment — anytime, anywhere.',1)+`<section><div class="w"><h2 class="rv">Now Playing</h2><div class="rv">${npCard()}</div><div class="grid" style="margin-top:28px">${[['♪','Great Music','From the latest hits to timeless classics.'],['◉','Live Shows','Engaging hosts and real conversations.'],['♡','Community','Your voice matters.']].map(f=>`<div class="card ft rv"><span class="ic">${f[0]}</span><b>${f[1]}</b><p>${f[2]}</p></div>`).join('')}</div></div></section>`,
+'/about':()=>hero('About OA F.M.','More than just a radio station — we are a family, and we are your voice.')+`<section><div class="w two"><div class="rv"><h2>Our Story</h2><p>OA F.M. was founded with a simple mission: to bring people together through great music, trusted information and meaningful conversations.</p><p>We started as a small community station and aim to stay a growing voice for the listeners we serve.</p><a class="btn" href="#/live">Listen Live</a></div><div class="art rv" style="${bg(350,'about-story')};font-size:30px;aspect-ratio:4/3;justify-content:center;align-items:center">ON AIR</div></div></section><section style="padding-top:0"><div class="w"><h2 class="rv">Our Mission</h2><p class="rv" style="max-width:680px">To connect people through great music, trusted information, engaging programming and conversations that matter.</p><div class="stats rv" style="margin-top:24px">${C.stats.map(s=>`<div><b data-count>${s[0]}</b><span class="mut">${s[1]}</span></div>`).join('')}</div>${note('Sample figures — replace in the config with accurate station information.')}</div></section>`,
+'/shows':()=>hero('Our Shows','Great programs. Amazing hosts. All day long.')+`<section><div class="w"><h2>Featured Shows</h2><label for="sq" class="mut">Search shows</label><input id="sq" placeholder="Search by name or host" style="max-width:320px;margin-bottom:20px"><div class="grid" id="sg">${SH.map(sc).join('')}</div>${note(`Schedules are placeholders awaiting station confirmation. ON AIR is calculated from the schedule in the ${C.tz} time zone.`)}</div></section>`,
+'/news':()=>hero('Latest News','Stay informed with the latest updates from around the world and our community.')+`<section><div class="w"><div class="fil" id="nf">${['All','Local','Entertainment','Music','Sports','Community'].map((c,i)=>`<button class="chip" aria-pressed="${i==0}" data-c="${c}">${c}</button>`).join('')}</div><label for="nq" class="mut">Search news</label><input id="nq" placeholder="Search articles" style="max-width:320px"><div id="nl2"></div><p><button class="chip" id="more">Load More</button></p>${note('All articles are placeholder content, not real news.')}</div></section>`,
+'/gallery':()=>hero('Our Gallery','Moments, memories and vibes from OA F.M.')+`<section><div class="w"><div class="fil" id="gf">${['All','Events','Studio','Community'].map((c,i)=>`<button class="chip" aria-pressed="${i==0}" data-c="${c}">${c}</button>`).join('')}</div><div class="grid" id="gg"></div>${note('Placeholder tiles — swap in real station photography.')}</div></section>`,
+'/contact':()=>hero('Get in Touch','We’d love to hear from you. Send us a message, call or follow us on social media.')+`<section><div class="w two" style="align-items:start"><div class="rv"><h2>Contact</h2>${[['Location',C.contact.address],['Phone',C.contact.phone],['Email',C.contact.email],['Hours',C.contact.hours]].map(c=>`<p><b>${c[0]}</b><br><span class="mut">${c[1]}</span></p>`).join('')}</div>
+<form id="cf" class="card rv" style="padding:22px" novalidate><label for="f1">Full name</label><input id="f1" required autocomplete="name"><div class="er"></div><label for="f2">Email address</label><input id="f2" type="email" required autocomplete="email"><div class="er"></div><label for="f3">Subject</label><input id="f3" required><div class="er"></div><label for="f4">Message</label><textarea id="f4" rows="5" required></textarea><div class="er"></div><button class="btn" style="margin-top:8px;width:100%;justify-content:center">Send Message</button><p id="cs" role="status" class="msg"></p></form></div></section>`,
+'/live':()=>`<div class="lp"><a href="#/" class="mut">← Back to Home</a><h1 style="font-size:26px;margin-top:16px">OA F.M. Live</h1><div class="disc" aria-hidden="true">♪</div><p class="mut">Now Playing</p><h2 style="margin:4px 0">${C.nowPlaying.title}</h2><div class="mut">${C.nowPlaying.artist}</div><p><span class="tag live st">LIVE</span></p>${wave()}<div style="display:flex;gap:18px;justify-content:center;align-items:center"><button class="pp big" data-play aria-label="Play">▶</button></div><div style="display:flex;gap:10px;justify-content:center;align-items:center;margin-top:22px"><button class="chip" id="mut" aria-label="Mute">🔊</button><label for="vol" class="mut" style="margin:0">Volume</label><input id="vol" type="range" min="0" max="1" step=".05" value="1" style="width:160px;padding:0"></div><p class="pe msg" role="status" style="margin-top:16px"></p>${setup()?'<p class="msg">Setup needed: add the station’s stream URL to <code>C.streamUrl</code>. Live streams show no progress bar; on-demand tracks would.</p>':''}</div>`};
+function legal(t){return hero(t,'Placeholder page — supply your own legal text before launch.')}
+/* ===== router ===== */
+const NAV=[['Home','/'],['About','/about'],['Shows','/shows'],['News','/news'],['Gallery','/gallery'],['Contact','/contact']];
+$('#nl').innerHTML=NAV.map(n=>`<li><a href="#${n[1]}" data-n="${n[1]}">${n[0]}</a></li>`).join('')+'<li class="mo"><a class="btn" href="#/live" style="display:none">Listen Live</a></li>';
+$('#soc').innerHTML=Object.entries(C.social).map(([k,v])=>v?`<a href="${esc(v)}" rel="noopener">${k}</a>`:`<span class="mut" style="margin-right:10px">${k} (not set)</span>`).join('');
+let menu=false;function tm(o){menu=o;const n=$('#nav');$('#bg').setAttribute('aria-expanded',o);$('#bg').textContent=o?'✕':'☰';if(innerWidth>860)return;const h=n.scrollHeight;RM?n.style.height=o?'auto':'0':anime({targets:n,height:o?[0,$('#nl').offsetHeight]:[n.offsetHeight,0],duration:260,easing:'easeOutQuad'});if(o&&!RM)setTimeout(()=>n.style.height='auto',280)}
+$('#bg').onclick=()=>tm(!menu);addEventListener('resize',()=>{if(innerWidth>860)$('#nav').style.height='auto';else if(!menu)$('#nav').style.height='0'});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu){tm(false);$('#bg').focus()}});
+function route(){let p=location.hash.slice(1)||'/';const m=$('#m');let h,ok=true;
+if(R[p])h=R[p]();else if(p==='/privacy')h=legal('Privacy Policy');else if(p==='/terms')h=legal('Terms and Conditions');
+else if(p.startsWith('/shows/')){const s=SH.find(x=>x.id===p.slice(7));h=s?hero(s.n,s.d)+`<section><div class="w"><p><b>Schedule:</b> ${sched(s)}</p><p><b>Host:</b> ${s.h}</p><p>${onAir(s)?'<span class="tag live">ON AIR</span>':'<span class="tag rec">Not on air now</span>'}</p><a class="btn" href="#/live">▶ Listen Live</a> <a class="btn" style="background:#fff;color:var(--red)" href="#/shows">All shows</a>${note('Schedule is a placeholder awaiting station confirmation.')}</div></section>`:(ok=false)}
+else if(p.startsWith('/news/')){const a=NW.find(x=>x.id===p.slice(6));h=a?hero(a.t,a.c)+`<section><div class="w"><p>${a.s}</p>${note('Placeholder article. Connect a CMS or backend to publish real stories.')}<p><a class="btn" href="#/news">Back to news</a></p></div></section>`:(ok=false)}
+else ok=false;
+if(!ok)h=hero('Page not found','That page doesn’t exist.')+'<section><div class="w"><a class="btn" href="#/">Go home</a></div></section>';
+m.innerHTML=h;document.title=(p==='/'?'':(($('h1',m)||{}).textContent||'')+' · ')+'OA F.M.';
+$$('nav a[data-n]').forEach(a=>a.classList.toggle('on',a.dataset.n===p||(p!=='/'&&p.startsWith(a.dataset.n)&&a.dataset.n!=='/')));
+scrollTo(0,0);tm(false);init(p);ui();motion()}
+function motion(){const els=$$('.rv');if(RM){els.forEach(e=>e.style.opacity=1);return}
+const hs=els.filter(e=>e.closest('.hero'));anime({targets:hs,opacity:[0,1],translateY:[16,0],delay:anime.stagger(110),duration:600,easing:'easeOutCubic'});
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){io.unobserve(en.target);anime({targets:en.target,opacity:[0,1],translateY:[20,0],duration:550,easing:'easeOutCubic'});$$('[data-count]',en.target).forEach(c=>{const m=c.textContent.match(/^(\d+)(.*)$/);if(m){const o={v:0};anime({targets:o,v:+m[1],round:1,duration:1200,easing:'easeOutQuad',update:()=>c.textContent=o.v+m[2]})}})}}),{threshold:.15});els.filter(e=>!e.closest('.hero')).forEach(e=>io.observe(e))}
+function init(p){
+if(p==='/shows'){$('#sq').oninput=e=>{const q=e.target.value.toLowerCase();$('#sg').innerHTML=SH.filter(s=>(s.n+s.h).toLowerCase().includes(q)).map(sc).join('')||'<p class="mut">No shows found.</p>';$$('#sg .rv').forEach(x=>x.style.opacity=1)}}
+if(p==='/news'){let cat='All',q='',n=3;const draw=()=>{const l=NW.filter(a=>(cat==='All'||a.c===cat)&&(a.t+a.s).toLowerCase().includes(q));$('#nl2').innerHTML=l.slice(0,n).map(a=>`<article class="news"><div class="art" style="${bg(a.hue,a.id)}"></div><div><span class="tag">${a.c}</span><h3>${a.t}</h3><p class="mut">${a.s}</p><p class="mut">${a.date}</p><a class="btn" style="padding:6px 14px;min-height:36px" href="#/news/${a.id}">Read More</a></div></article>`).join('')||'<p class="mut">No articles match.</p>';$('#more').hidden=l.length<=n};
+$('#nf').onclick=e=>{const b=e.target.closest('[data-c]');if(!b)return;cat=b.dataset.c;$$('#nf button').forEach(x=>x.setAttribute('aria-pressed',x===b));n=3;draw()};$('#nq').oninput=e=>{q=e.target.value.toLowerCase();draw()};$('#more').onclick=()=>{n+=3;draw()};draw()}
+if(p==='/gallery'){let cat='All';const draw=()=>{$('#gg').innerHTML=GL.map((g,i)=>({g,i})).filter(o=>cat==='All'||o.g.c===cat).map(o=>`<button class="art" data-i="${o.i}" style="${bg(o.g.hue,'gallery-'+(o.i+1))};border:0;cursor:pointer" aria-label="Open ${o.g.t}">${o.g.t}</button>`).join('')};
+$('#gf').onclick=e=>{const b=e.target.closest('[data-c]');if(!b)return;cat=b.dataset.c;$$('#gf button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw()};$('#gg').onclick=e=>{const b=e.target.closest('[data-i]');if(b)lightbox(+b.dataset.i,b)};draw()}
+if(p==='/contact')form();
+if(p==='/live'){const v=$('#vol');v.oninput=()=>{A.volume=+v.value};v.value=A.volume;$('#mut').onclick=()=>{A.muted=!A.muted;ui()}}}
+function lightbox(i,opener){const vis=GL.map((g,k)=>k);const d=document.createElement('div');d.className='lb';d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');d.setAttribute('aria-label','Gallery image');
+const draw=()=>{const g=GL[i];d.innerHTML=`<div class="art" style="${bg(g.hue,'gallery-'+(i+1))};justify-content:center;align-items:center">${g.t} · ${g.c}</div><button style="top:16px;right:16px" aria-label="Close">✕</button><button style="left:12px;top:50%" aria-label="Previous image">‹</button><button style="right:12px;top:50%" aria-label="Next image">›</button>`;const b=$$('button',d);b[0].onclick=close;b[1].onclick=()=>{i=(i+GL.length-1)%GL.length;draw()};b[2].onclick=()=>{i=(i+1)%GL.length;draw()};b[0].focus()};
+const key=e=>{if(e.key==='Escape')close();if(e.key==='ArrowLeft'){i=(i+GL.length-1)%GL.length;draw()}if(e.key==='ArrowRight'){i=(i+1)%GL.length;draw()}if(e.key==='Tab'){const b=$$('button',d);const f=b.indexOf(document.activeElement);e.preventDefault();b[(f+(e.shiftKey?b.length-1:1))%b.length].focus()}};
+function close(){d.remove();removeEventListener('keydown',key);opener&&opener.isConnected&&opener.focus()}
+addEventListener('keydown',key);document.body.append(d);draw()}
+function form(){const f=$('#cf'),fs=['#f1','#f2','#f3','#f4'].map(s=>$(s)),st=$('#cs');
+f.onsubmit=async e=>{e.preventDefault();let ok=true;fs.forEach(x=>{const er=x.nextElementSibling;let m='';if(!x.value.trim())m='This field is required.';else if(x.type==='email'&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(x.value))m='Enter a valid email address.';er.textContent=m;x.setAttribute('aria-invalid',!!m);if(m)ok=false});
+if(!ok){fs.find(x=>x.getAttribute('aria-invalid')==='true').focus();return}
+if(!C.formEndpoint){st.className='msg err';st.textContent='Message not sent: no form backend is connected yet. Set formEndpoint in the config to enable delivery.';return}
+st.className='msg';st.textContent='Sending…';try{const r=await fetch(C.formEndpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:fs[0].value,email:fs[1].value,subject:fs[2].value,message:fs[3].value})});if(!r.ok)throw 0;st.textContent='Thank you — your message was sent.';f.reset()}catch(_){st.className='msg err';st.textContent='Something went wrong sending your message. Please try again.'}}}
+addEventListener('hashchange',route);route();
+</script></body></html>
