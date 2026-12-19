@@ -14,3 +14,4 @@ Gemfile.lock
 /restaurant/includes/config.php
 /restaurant/database/
 /school/config/
+/school/database/
