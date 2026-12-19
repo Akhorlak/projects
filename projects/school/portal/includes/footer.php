@@ -1,0 +1,1 @@
+<?php panel_close();

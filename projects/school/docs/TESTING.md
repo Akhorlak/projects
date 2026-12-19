@@ -1,0 +1,17 @@
+# Manual test checklist (use Paystack TEST keys)
+- [ ] Install, sign in as super admin, change nothing, confirm dashboard loads.
+- [ ] Create class, arm, subject, assign subject to class, create teacher, assign teacher.
+- [ ] Admit a student (note one-time password), sign in at /portal, forced password change works.
+- [ ] Teacher: enter marks (>max rejected), save draft, CSV upload with a bad row (whole file rejected), submit.
+- [ ] Assign a class teacher. All subject teachers submit; class teacher sees blockers until the last subject is in, enters attendance + remarks, approves. Class is then locked.
+- [ ] Admin: Results Review shows class status; reopen with a reason; correct a score with a reason and see the history.
+- [ ] Student result shows previous term / cumulative (Term 2+), and PDF downloads; a student who owes fees or has no code cannot open the PDF URL.
+- [ ] (Release mode default) results visible once the class teacher approves. Student: unpublished term shows "not published"; 2021 / term 4 impossible; unconfigured term refused.
+- [ ] Fee set → student blocked with link to pay; record offline payment → unblocked.
+- [ ] Generate codes; wrong code ×5 → throttled; valid code unlocks; same code on another student fails; reopening result needs no code.
+- [ ] Buy code via Paystack test card: result unlocks; refresh callback page → no duplicate code (check Payments).
+- [ ] Close browser before callback: webhook (or "Re-verify" in Payments) still unlocks.
+- [ ] Tamper: change `session`/`term` in result-view URL to a locked term → redirected, not shown.
+- [ ] Teacher cannot open another teacher's assignment id/link; expired/revoked link refused.
+- [ ] Bursar account cannot see Grading/Results; academic officer cannot see Payments/Scratch.
+- [ ] News draft not visible publicly; published shows on home; event past/upcoming split.
