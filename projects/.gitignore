@@ -13,3 +13,4 @@ Gemfile.lock
 # Private files and directories
 /restaurant/includes/config.php
 /restaurant/database/
+/school/config/
