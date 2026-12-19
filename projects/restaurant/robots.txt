@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /actions/
+Disallow: /cart.php
+Disallow: /checkout.php
+Disallow: /account.php
+# Add before launch: Sitemap: https://YOUR-DOMAIN/sitemap.php
