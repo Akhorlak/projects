@@ -1,0 +1,15 @@
+# Basic Jekyll gitignores
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# Ruby/bundler
+/vendor
+
+# GitHub Pages
+Gemfile.lock
+
+# Private files and directories
+/restaurant/includes/config.php
+/restaurant/database/
