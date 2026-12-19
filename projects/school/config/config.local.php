@@ -23,8 +23,8 @@ return [
     // Changing it later invalidates every stored scratch-code hash!
     'app_key'   => '63c4a57f4e7f3d1deca1e7a437b1617ecfb826b15ccd911775af59c028568709',
     'paystack' => [
-        'secret_key' => 'sk_test_xxxxxxxxxxxxxxxxxxxxxxxx',   // sk_live_... in production
-        'public_key' => 'pk_test_xxxxxxxxxxxxxxxxxxxxxxxx',
+        'secret_key' => '',   // sk_live_... in production
+        'public_key' => '',
     ],
     'debug' => true,
 ];
