@@ -23,8 +23,8 @@ return [
     // Changing it later invalidates every stored scratch-code hash!
     'app_key'   => 'CHANGE_ME_64_HEX_CHARS',
     'paystack' => [
-        'secret_key' => 'sk_test_xxxxxxxxxxxxxxxxxxxxxxxx',   // sk_live_... in production
-        'public_key' => 'pk_test_xxxxxxxxxxxxxxxxxxxxxxxx',
+        'secret_key' => '',   // sk_live_... in production
+        'public_key' => '',
     ],
     // XAMPP/Windows: if online payments fail with an SSL certificate error, download https://curl.se/ca/cacert.pem
     // and point to it here, e.g. 'C:/xampp/php/extras/ssl/cacert.pem'. Leave null on normal hosting.
